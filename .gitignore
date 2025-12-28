@@ -1,0 +1,283 @@
+# .gitignore for Pneumonia Detection Project
+ 
+# DATASET FILES (Large files - don't commit to Git)
+ 
+# Dataset directories
+data/raw/
+data/processed/
+data/splits/*.csv
+
+# Dataset archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Specific dataset files
+*radiography*.zip
+*covid*.zip
+*pneumonia*.zip
+*chest-xray*.zip
+
+# VIRTUAL ENVIRONMENTS
+# General virtual environment folders
+venv/
+env/
+ENV/
+myenv/
+.venv/
+.env/
+
+# Conda environments
+conda-env/
+.conda/
+
+# Virtualenv
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+ 
+# PYTHON CACHE & COMPILED FILES
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+ 
+# JUPYTER NOTEBOOK
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+ 
+# MODEL FILES (Large files - optional, comment out if you want to commit models)
+ 
+
+# Trained models (can be large)
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.pkl
+models/*.ckpt
+
+# Keep the models directory but ignore its contents
+# Uncomment the line below if you want to keep the directory structure
+# !models/.gitkeep
+
+ 
+# LOGS & RESULTS
+ 
+
+# Log files
+logs/
+*.log
+
+# TensorBoard logs
+runs/
+logs/tensorboard/
+
+# Training results (optional - comment out if you want to commit results)
+# results/*.png
+# results/*.json
+# results/*.csv
+
+ 
+# IDE & EDITOR FILES
+ 
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+ 
+# OPERATING SYSTEM FILES
+ 
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+ 
+# TEMPORARY FILES
+ 
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Cache files
+*.cache
+.cache/
+
+ 
+# PYTEST & TESTING
+ 
+
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+*.cover
+*.py,cover
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+ 
+# DOCUMENTATION
+ 
+
+# Sphinx documentation
+docs/_build/
+docs/_static/
+docs/_templates/
+
+# mkdocs
+site/
+
+ 
+# DATABASES
+ 
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+ 
+# ENVIRONMENT VARIABLES
+ 
+
+# Environment variable files
+.env
+.env.local
+.env.*.local
+
+ 
+# MISC
+ 
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Secrets
+secrets.json
+credentials.json
+*.key
+*.pem
+
+# Kaggle API credentials
+kaggle.json
+
+ 
+# PROJECT SPECIFIC
+ 
+
+# Checkpoint files (uncomment if you want to ignore all checkpoints)
+# checkpoint_*.pth
+
+# Experiment tracking
+experiments/
+wandb/
+mlruns/
+
+# Downloaded pretrained models
+pretrained/
+checkpoints/
+
+ 
+# KEEP THESE DIRECTORIES (but ignore contents)
+# Keep empty directories with .gitkeep files
+!**/.gitkeep
